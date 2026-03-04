@@ -1,5 +1,9 @@
 # OpenClaw Google Antigravity Auth (Custom)
 
+[![Language](https://img.shields.io/badge/Language-English-blue)](./README.md)
+[![Language](https://img.shields.io/badge/语言-中文-red)](./README.zh-CN.md)
+[![Last Commit](https://img.shields.io/github/last-commit/yuanyang749/openclaw-google-antigravity-auth-custom)](https://github.com/yuanyang749/openclaw-google-antigravity-auth-custom/commits/main)
+
 Custom OpenClaw plugin for `google-antigravity` OAuth using **your own** Google OAuth client credentials.
 
 中文文档: [README.zh-CN.md](./README.zh-CN.md)
@@ -7,9 +11,24 @@ Custom OpenClaw plugin for `google-antigravity` OAuth using **your own** Google 
 ## Why
 The legacy `google-antigravity-auth` path was removed from upstream releases. This plugin keeps an opt-in, self-managed flow using your own `clientId` and `clientSecret`.
 
-## Files
-- `index.ts` - plugin implementation
-- `openclaw.plugin.json` - plugin metadata + config schema
+## Repository Structure & What Each File Does
+- `index.ts` - Plugin runtime implementation (registers provider, OAuth flow, token exchange, callback handling).
+- `openclaw.plugin.json` - Plugin manifest + config schema (`clientId`, `clientSecret`).
+- `README.md` - English usage guide.
+- `README.zh-CN.md` - Chinese usage guide.
+
+## Quick Start (End-to-End)
+1. Put this plugin directory under your workspace plugin path.
+2. Add plugin path + entry into `~/.openclaw/openclaw.json`.
+3. Fill your own `clientId` and `clientSecret`.
+4. Restart gateway:
+   ```bash
+   openclaw gateway restart
+   ```
+5. Run the authorization command (not a test command):
+   ```bash
+   openclaw models auth login --provider google-antigravity
+   ```
 
 ## Configure in `openclaw.json`
 
@@ -67,7 +86,7 @@ The legacy `google-antigravity-auth` path was removed from upstream releases. Th
 - You are solely responsible for compliance, access control, billing impact, and account security.
 - The authors/maintainers provide this plugin "as is" without warranty and are not liable for account loss, service interruption, or indirect damages.
 
-## Test
+## Authorization Command
 ```bash
 openclaw models auth login --provider google-antigravity
 ```
