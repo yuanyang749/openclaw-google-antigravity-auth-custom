@@ -2,6 +2,8 @@
 
 Custom OpenClaw plugin for `google-antigravity` OAuth using **your own** Google OAuth client credentials.
 
+中文文档: [README.zh-CN.md](./README.zh-CN.md)
+
 ## Why
 The legacy `google-antigravity-auth` path was removed from upstream releases. This plugin keeps an opt-in, self-managed flow using your own `clientId` and `clientSecret`.
 
