@@ -1,0 +1,13 @@
+{
+  "id": "google-antigravity-auth",
+  "name": "Google Antigravity Auth (Custom)",
+  "description": "Custom OAuth flow for Google Antigravity using your own GCP credentials.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "clientId": { "type": "string" },
+      "clientSecret": { "type": "string" }
+    }
+  }
+}
